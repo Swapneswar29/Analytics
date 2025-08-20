@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: test
+    database: SWAPNESWAR  
+    schema: DBT  
+    tables:
+      - name: WEATHER
+      - name: BIKE
